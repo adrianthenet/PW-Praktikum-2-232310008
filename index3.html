@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan-3 - Lab Pemrograman Web</title>
+    <style>
+       
+        * {
+            margin: 1px;
+            padding: 0px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            
+            padding: 0px;
+        }
+
+        .container-utama {
+            
+            margin: 0 auto;
+            
+            
+            overflow: hidden;
+        }
+
+        header h2 {
+            padding: 10px 15px;
+            font-size: 20px;
+        }
+
+        nav {
+            background-color: #3f51b5;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+        }
+
+        .logo-kecil {
+            width: 25px;
+            height: 25px;
+            background-image: url('./images/logoibik.png');
+            background-size: cover;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 12px 20px;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+       
+        section {
+            background-color: #e8eaf6;
+            height: 220px;
+            
+            border-bottom: 1px solid #ddd;
+        }
+
+        .quote-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-style: italic;
+        }
+
+        .quote-text h1 {
+            font-size: 32px;
+            color: #333;
+            margin-top: 30px;
+            
+            
+        }
+
+        .quote-text p {
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-top: 10px;
+
+        }
+
+       
+        .article-container {
+            display: flex;
+            gap: 20px;
+            padding: 50px 100px;
+        }
+
+        article {
+            flex: 1;
+            border: 1px solid black;
+            display: flex;
+            flex-direction: column;
+        }
+
+        article img {
+            width: 100%;
+            height: auto;
+            border-bottom: 1px solid black;
+        }
+
+        .p-content {
+            padding: 15px;
+            font-size: 13px;
+            line-height: 1.5;
+            text-align: justify;
+            flex-grow: 1;
+        }
+
+        .article-footer {
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid black;
+        }
+
+        .btn-view {
+            background-color: #3f51b5;
+            color: white;
+            border: none;
+            padding: 7px 10px;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+
+        .time {
+            font-size: 11px;
+            color: #888;
+        }
+
+        footer {
+            text-align: center;
+            border-top: 1px solid black;
+            padding: 15px 0;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-utama">
+        <header>
+            
+            <nav>
+                <div class="logo-kecil"></div>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="index4.html">Profile</a></li>
+                    <li><a href="#">Contact US</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section>
+            <div class="quote-text">
+                <h1>"Two things are infinite<br>the universe and human stupidity<br>and I'm not sure about the universe."</h1>
+                <p>" ALBERT EINSTEIN "</p>
+            </div>
+        </section>
+
+        <div class="article-container">
+            <article>
+                <img src="./images/alamsemesta2.jpg " alt="alam semesta">
+                <div class="p-content">
+                    <p>Pemahaman kita tentang alam semesta terus berkembang seiring dengan kemajuan teknologi dan penelitian ilmiah. Dengan menggunakan teleskop dan instrumen lainnya, para astronom dapat mempelajari lebih dalam tentang asal-usul dan evolusi alam semesta, serta mencari tahu apakah ada kehidupan di tempat lain di luar Bumi. Alam semesta adalah tempat yang menakjubkan dan penuh misteri yang terus memikat perhatian manusia untuk dijelajahi dan dipahami.</p>
+                </div>
+                <div class="article-footer">
+                    <a href="index.html" class="btn-view" style="text-decoration: none; display: inline-block;">View</a>
+                    <span class="time">9 mins</span>
+                </div>
+            </article>
+
+            <article>
+                <img src="./images/telescopejameswebb.jpg" alt="telescope james webb">
+                <div class="p-content">
+                    <p>Teleskop James Webb adalah teleskop luar angkasa yang dirancang untuk mengamati objek-objek di alam semesta dengan kualitas gambar yang sangat tinggi. Teleskop ini dilengkapi dengan cermin utama yang terbuat dari bahan titanium dan aluminium, serta berbagai instrumen ilmiah yang memungkinkan para ilmuwan untuk mempelajari pembentukan galaksi, planet, dan sistem tata surya.</p>
+                </div>
+                <div class="article-footer">
+                    <a href="index2.html" class="btn-view" style="text-decoration: none; display: inline-block;">View</a>
+                    <span class="time">9 mins</span>
+                </div>
+            </article>
+        </div>
+
+        <footer>
+            <p>Copyright &copy; Adrian A.M 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
